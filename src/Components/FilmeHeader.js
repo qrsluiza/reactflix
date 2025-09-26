@@ -36,27 +36,6 @@ function FilmeHeader({ filme }) {
 
                     <div className="atores-container">{filme.elenco}</div>
                  
-                     <div className='Botoes-detalhes'>
-        
-                          <span className='estilo-botao'><FaPlay color ="000000" className='Icone'/> Assistir</span>
-
-                           <span className='estilo-lista'> <IoAddCircleOutline color ="000000" className='Lista'/>Minha Lista </span>
-                     </div>
-
-                
-
-                    <div className='card-menu'>
-                        <Link className='cor-visao'>
-                            COMENTÁRIOS
-                        </Link>
-                        <Link className='cor-visao' to={'/catalogo'}> 
-                            TITULOS SEMELHANTES 
-                        </Link>
-                        <Link className='cor-visao'>
-                            DETALHES
-                        </Link>
-                    </div>
-
                 </div>
             </div>
         </div>
