@@ -10,12 +10,12 @@ function FilmeHeader({ filme }) {
 
                 <div className='NomeFilme'>{filme.titulo}</div>
 
-                <div className='Tempo'>{filme.duracao}</div>
+              
 
                 <div className='caracteristicas'>
-                 <div className='lancamento'>{filme.ano_lancamento}</div>
-                <div className='temporadas'>{filme.temporadas}</div>
-                    <span className='hd-texto'>HD</span>
+                <div >{filme.duracao}</div>
+                 <div >{filme.ano_lancamento}</div>
+                <div>{filme.temporadas}</div>
                     </div>
 
 
