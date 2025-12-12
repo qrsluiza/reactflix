@@ -6,7 +6,7 @@ function FilmeBanner ({filme}){
         <div className='Banner'>
             <img src={filme.fotoThumbnail} class="BannerImg"/>
         </div>
-
+    
     )
 
 }
